@@ -17,6 +17,9 @@
     "type": "git",
     "url": "https://github.com/gossi/markdown-it-compiler.git"
   },
+  "bugs": {
+    "url": "https://github.com/gossi/markdown-it-compiler/issues"
+  },
   "main": "index.js",
   "typings": "index.d.ts",
   "dependencies": {
